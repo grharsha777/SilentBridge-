@@ -1,0 +1,131 @@
+.dash { padding: 1.5rem; max-width: 960px; }
+.header { margin-bottom: 1.5rem; }
+.headerRow { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+.title { font-size: var(--text-2xl); font-weight: 700; margin-bottom: 0.25rem; }
+.sub { color: var(--text-secondary); font-size: var(--text-sm); }
+
+.runBtn {
+  display: flex; align-items: center; gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: var(--accent-foreground);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+.runBtn:hover:not(:disabled) { background: var(--accent-hover); }
+.runBtn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.spinner {
+  display: inline-block;
+  width: 14px; height: 14px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+.errorBanner {
+  background: var(--status-error-bg);
+  color: var(--status-error-text);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  margin-bottom: 1.5rem;
+  display: flex; align-items: center; gap: 0.5rem;
+}
+
+/* Health Score */
+.scoreCard {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  margin-bottom: 1.5rem;
+}
+.scoreRing { position: relative; width: 80px; height: 80px; flex-shrink: 0; }
+.scoreSvg { width: 100%; height: 100%; }
+.scoreText {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-xl);
+  font-weight: 700;
+  font-family: var(--font-mono);
+}
+.scoreMeta { display: flex; flex-direction: column; gap: 0.25rem; }
+.scoreLabel { font-size: var(--text-md); font-weight: 600; }
+.scoreTime { font-size: var(--text-xs); color: var(--text-muted); font-family: var(--font-mono); }
+.scoreBreakdown { font-size: var(--text-xs); color: var(--text-secondary); }
+
+/* Categories */
+.catSection { margin-bottom: 1.5rem; }
+.catTitle { font-size: var(--text-md); font-weight: 600; margin-bottom: 0.75rem; color: var(--text-secondary); }
+.metricsGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0.75rem; }
+
+.metricCard {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  border-left: 3px solid var(--border);
+}
+.status_pass { border-left-color: var(--conf-high); }
+.status_warn { border-left-color: var(--conf-medium); }
+.status_fail { border-left-color: var(--conf-low); }
+.status_info { border-left-color: var(--status-info-text); }
+
+.metricHeader { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; }
+.statusIcon {
+  width: 20px; height: 20px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%;
+  font-size: 0.7rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.icon_pass { background: var(--conf-high-bg); color: var(--conf-high); }
+.icon_warn { background: var(--conf-medium-bg); color: var(--conf-medium); }
+.icon_fail { background: var(--conf-low-bg); color: var(--conf-low); }
+.icon_info { background: var(--status-info-bg); color: var(--status-info-text); }
+.metricLabel { font-size: var(--text-sm); font-weight: 500; }
+
+.metricValue { margin-bottom: 0.5rem; }
+.metricNum { font-size: var(--text-xl); font-weight: 700; font-family: var(--font-mono); }
+.metricUnit { font-size: var(--text-xs); color: var(--text-muted); margin-left: 0.25rem; }
+.metricNotes { font-size: var(--text-xs); color: var(--text-muted); line-height: 1.4; }
+
+/* Provenance */
+.provenanceNote {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: var(--status-info-bg);
+  border-radius: var(--radius-md);
+  font-size: var(--text-xs);
+  color: var(--status-info-text);
+  line-height: 1.5;
+}
+.provenanceNote strong { font-weight: 600; }
+
+/* Empty state */
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 3rem;
+  text-align: center;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.emptyIcon { font-size: 2rem; }
+.emptyTitle { font-size: var(--text-md); font-weight: 600; }
+.emptyDesc { font-size: var(--text-sm); color: var(--text-muted); max-width: 360px; }

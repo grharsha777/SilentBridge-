@@ -1,0 +1,22 @@
+.banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.65rem 0.875rem;
+  border-radius: var(--radius-md);
+  border-left: 3px solid;
+  animation: fadeIn 0.2s ease;
+  font-size: var(--text-sm);
+}
+.warning { background: var(--fallback-bg);         border-color: var(--fallback-border);   }
+.info    { background: var(--status-info-bg);      border-color: var(--status-info-text);  }
+.error   { background: var(--status-error-bg);     border-color: var(--status-error-text); }
+
+.icon { font-size: 0.875rem; margin-top: 0.05rem; flex-shrink: 0; }
+.warning .icon { color: var(--fallback-border); }
+.info    .icon { color: var(--status-info-text); }
+.error   .icon { color: var(--status-error-text); }
+
+.body { display: flex; flex-direction: column; gap: 0.15rem; }
+.reason { font-weight: 500; color: var(--text-primary); }
+.suggestion { color: var(--text-secondary); font-size: var(--text-xs); }

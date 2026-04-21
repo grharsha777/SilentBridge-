@@ -1,0 +1,230 @@
+/* 
+  SilentBridge Design System — Extended
+  Enterprise Global Tokens v2
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  /* Base surfaces */
+  --bg-base: #f8f9fa;
+  --bg-surface: #ffffff;
+  --bg-input: #f1f3f4;
+  --bg-hover: #f1f3f4;
+
+  /* Borders */
+  --border-subtle: #eaeaea;
+  --border: #e0e0e0;
+  --border-focus: #1a1a1a;
+
+  /* Text */
+  --text-primary: #0d0d0d;
+  --text-secondary: #5f6368;
+  --text-muted: #9aa0a6;
+
+  /* Accent (primary action) */
+  --accent: #1a1a1a;
+  --accent-foreground: #ffffff;
+  --accent-hover: #2d2d2d;
+
+  /* Status */
+  --status-info-bg: #e8f0fe;
+  --status-info-text: #1967d2;
+  --status-success-bg: #e6f4ea;
+  --status-success-text: #137333;
+  --status-warning-bg: #fef7e0;
+  --status-warning-text: #b06000;
+  --status-error-bg: #fce8e6;
+  --status-error-text: #c5221f;
+  --danger: #c5221f;
+  --status-danger: #c5221f;
+  --status-running: #1967d2;
+  --status-running-bg: #e8f0fe;
+  --status-warning: #b06000;
+
+  /* Confidence levels */
+  --conf-high: #137333;
+  --conf-high-bg: rgba(19, 115, 51, 0.08);
+  --conf-medium: #b06000;
+  --conf-medium-bg: rgba(176, 96, 0, 0.08);
+  --conf-low: #c5221f;
+  --conf-low-bg: rgba(197, 34, 31, 0.08);
+
+  /* Coverage badges */
+  --badge-official: #137333;
+  --badge-official-bg: #e6f4ea;
+  --badge-probable: #b06000;
+  --badge-probable-bg: #fef7e0;
+  --badge-fingerspell: #7b2d8b;
+  --badge-fingerspell-bg: #f3e8fd;
+  --badge-unsupported: #5f6368;
+  --badge-unsupported-bg: #f1f3f4;
+
+  /* Fallback banner */
+  --fallback-border: #f29900;
+  --fallback-bg: rgba(242, 153, 0, 0.06);
+
+  /* Layout */
+  --sidebar-width: 220px;
+  --topbar-height: 52px;
+
+  /* Radii */
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-full: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0,0,0,0.06);
+  --shadow-md: 0 2px 8px 0 rgba(0,0,0,0.10);
+  --shadow-lg: 0 4px 16px 0 rgba(0,0,0,0.12);
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Font sizes */
+  --text-xs: 0.6875rem;
+  --text-sm: 0.75rem;
+  --text-base: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+}
+
+[data-theme='dark'] {
+  --bg-base: #0a0a0a;
+  --bg-surface: #111111;
+  --bg-input: #1c1c1c;
+  --bg-hover: #1c1c1c;
+
+  --border-subtle: #1e1e1e;
+  --border: #2a2a2a;
+  --border-focus: #ffffff;
+
+  --text-primary: #f1f1f1;
+  --text-secondary: #8d8d8d;
+  --text-muted: #5a5a5a;
+
+  --accent: #f1f1f1;
+  --accent-foreground: #0a0a0a;
+  --accent-hover: #d4d4d4;
+
+  --status-info-bg: rgba(25, 103, 210, 0.15);
+  --status-info-text: #6ea6ff;
+  --status-success-bg: rgba(19, 115, 51, 0.15);
+  --status-success-text: #57bb8a;
+  --status-warning-bg: rgba(176, 96, 0, 0.15);
+  --status-warning-text: #f9a825;
+  --status-error-bg: rgba(197, 34, 31, 0.15);
+  --status-error-text: #ef5350;
+  --danger: #ef5350;
+  --status-danger: #ef5350;
+  --status-running: #6ea6ff;
+  --status-running-bg: rgba(25, 103, 210, 0.15);
+  --status-warning: #f9a825;
+
+  --conf-high: #57bb8a;
+  --conf-high-bg: rgba(87, 187, 138, 0.12);
+  --conf-medium: #f9a825;
+  --conf-medium-bg: rgba(249, 168, 37, 0.12);
+  --conf-low: #ef5350;
+  --conf-low-bg: rgba(239, 83, 80, 0.12);
+
+  --badge-official: #57bb8a;
+  --badge-official-bg: rgba(87, 187, 138, 0.12);
+  --badge-probable: #f9a825;
+  --badge-probable-bg: rgba(249, 168, 37, 0.12);
+  --badge-fingerspell: #ce93d8;
+  --badge-fingerspell-bg: rgba(206, 147, 216, 0.12);
+  --badge-unsupported: #5a5a5a;
+  --badge-unsupported-bg: rgba(90, 90, 90, 0.12);
+
+  --fallback-border: #f9a825;
+  --fallback-bg: rgba(249, 168, 37, 0.06);
+
+  --shadow-sm: 0 1px 2px 0 rgba(0,0,0,0.3);
+  --shadow-md: 0 2px 8px 0 rgba(0,0,0,0.4);
+  --shadow-lg: 0 4px 16px 0 rgba(0,0,0,0.5);
+}
+
+/* Reset */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+/* Elements */
+button { background: none; border: none; font-family: inherit; font-size: inherit; cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+input, textarea, select { font-family: inherit; font-size: inherit; }
+code, pre { font-family: var(--font-mono); }
+
+/* Focus */
+:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 2px;
+  border-radius: var(--radius-xs);
+}
+
+/* Utility: card */
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+}
+
+/* Utility: pill badge */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.125rem 0.5rem;
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+/* Animations */
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-8px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes letterPop {
+  0%   { transform: scale(0.8); opacity: 0; }
+  60%  { transform: scale(1.1); }
+  100% { transform: scale(1);   opacity: 1; }
+}

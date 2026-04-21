@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">ISL sign: why</title>
+  <desc id="desc">SilentBridge avatar performing the Indian Sign Language sign for "why".</desc>
+  <defs>
+    <style>
+      .bg { fill: #1a1e2e; }
+      .torso { fill: #2a3a5c; }
+      .shirt { fill: #3d5a8a; }
+      .skin { fill: #d4a574; }
+      .skin-dark { fill: #c49464; }
+      .outline { fill: none; stroke: #1a2030; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+      .outline-thin { fill: none; stroke: #1a2030; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .finger { fill: #d8ad7c; stroke: #1a2030; stroke-width: 2.5; }
+      .eye { fill: #e8e8ff; }
+      .pupil { fill: #1a2030; }
+      .mouth { fill: none; stroke: #8b5e5e; stroke-width: 3.5; stroke-linecap: round; }
+      .hair { fill: #1a1a2e; }
+      .glow { fill: none; stroke: #4a6fa5; stroke-width: 1; opacity: 0.3; }
+      .label-bg { fill: rgba(0,0,0,0.6); }
+      .label-text { fill: #e8e8ff; font-family: 'Inter', system-ui, sans-serif; font-size: 14px; font-weight: 600; letter-spacing: 0.05em; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect class="bg" width="640" height="480" rx="0" />
+  <ellipse cx="320" cy="460" rx="120" ry="12" fill="#141828" opacity="0.6" />
+
+  <!-- Body -->
+  <g>
+    <rect class="shirt" x="240" y="178" width="160" height="240" rx="78" />
+    <rect class="torso" x="290" y="170" width="60" height="36" rx="18" />
+    
+    <!-- Head -->
+    <circle class="skin" cx="320" cy="125" r="58" />
+    <ellipse class="hair" cx="320" cy="85" rx="60" ry="28" />
+    <path class="hair" d="M262 105 Q260 70 290 60 Q320 52 350 60 Q380 70 378 105" />
+    
+    <!-- Eyes -->
+    <g transform="translate(0 -6)">
+      <ellipse class="eye" cx="298" cy="120" rx="8" ry="7" />
+      <ellipse class="eye" cx="342" cy="120" rx="8" ry="7" />
+      <ellipse class="pupil" cx="299" cy="121" rx="4" ry="4.5">
+        <animate attributeName="ry" values="4.5;4.5;0.5;4.5;4.5" dur="4s" repeatCount="indefinite" />
+      </ellipse>
+      <ellipse class="pupil" cx="341" cy="121" rx="4" ry="4.5">
+        <animate attributeName="ry" values="4.5;4.5;0.5;4.5;4.5" dur="4s" repeatCount="indefinite" />
+      </ellipse>
+    </g>
+    
+    <!-- Mouth -->
+    <path class="mouth" d="M302 156 L338 156" />
+  </g>
+
+  <!-- Left arm + hand -->
+  <g transform="translate(260 248)">
+    <path class="outline" d="M0 0 Q-20 0 -50 30" />
+    <g transform="translate(-62 38)">
+      <ellipse class="skin" cx="0" cy="0" rx="18" ry="14" />
+      <rect class="finger" x="-8" y="-30" width="6" height="18" rx="3" />
+      <rect class="finger" x="-1" y="-32" width="6" height="20" rx="3" />
+      <rect class="finger" x="6" y="-30" width="6" height="18" rx="3" />
+    </g>
+  </g>
+
+  <!-- Right arm + hand (signing hand) -->
+  <g transform="translate(380 240)">
+    <g>
+      
+      <path class="outline" d="M0 0 Q20 -10 -10 -110" />
+      <g transform="translate(-10 -110)">
+        <ellipse class="skin" cx="0" cy="0" rx="20" ry="15" transform="rotate(0 0 0)" />
+    <rect class="finger" x="-3" y="-48" width="7" height="32" rx="3.5" transform="rotate(0 0 0)" />
+    <ellipse class="skin-dark" cx="-8" cy="-8" rx="8" ry="6" transform="rotate(0 0 0)" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Sign label overlay -->
+  <rect class="label-bg" x="0" y="440" width="640" height="40" rx="0" />
+  <text class="label-text" x="320" y="465" text-anchor="middle">WHY</text>
+
+  <!-- Subtle glow accent -->
+  <circle class="glow" cx="320" cy="240" r="200">
+    <animate attributeName="r" values="195;205;195" dur="3s" repeatCount="indefinite" />
+  </circle>
+</svg>

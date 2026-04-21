@@ -1,0 +1,21 @@
+.wrap {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  background: var(--bg-input);
+}
+.btn {
+  padding: 0.25rem 0.65rem;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: background 0.15s, color 0.15s;
+  letter-spacing: 0.04em;
+}
+.btn:hover { background: var(--bg-hover); color: var(--text-primary); }
+.active {
+  background: var(--accent);
+  color: var(--accent-foreground);
+}
+.active:hover { background: var(--accent-hover); color: var(--accent-foreground); }

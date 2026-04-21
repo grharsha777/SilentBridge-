@@ -1,0 +1,49 @@
+
+> silentbridge@0.1.0 dev
+> next dev --port 3000
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.15.1:3000
+- Environments: .env
+✓ Ready in 3.8s
+Creating turbopack project {
+  dir: 'C:\\Users\\G R  HARSHA\\OneDrive\\Desktop\\ISLerator',
+  testMode: true
+}
+
+ POST /api/text-to-isl 200 in 4.3s (next.js: 1266ms, application-code: 3.1s)
+○ Compiling / ...
+ GET / 200 in 3.9s (next.js: 3.4s, application-code: 429ms)
+ GET /dashboard 200 in 1144ms (next.js: 1070ms, application-code: 74ms)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior (file://C:/Users/G R  HARSHA/OneDrive/Desktop/ISLerator/.next/dev/static/chunks/node_modules_next_dist_115brz8._.js:2431:13)
+ GET /api/health 200 in 2.3s (next.js: 261ms, application-code: 1997ms)
+ GET /api/health 200 in 809ms (next.js: 18ms, application-code: 791ms)
+ GET /dashboard/text-to-isl 200 in 936ms (next.js: 882ms, application-code: 55ms)
+ POST /api/text-to-isl 200 in 996ms (next.js: 67ms, application-code: 929ms)
+ POST /api/text-to-isl 200 in 2.2s (next.js: 6ms, application-code: 2.2s)
+ POST /api/text-to-isl 200 in 1184ms (next.js: 7ms, application-code: 1178ms)
+ POST /api/text-to-isl 200 in 1293ms (next.js: 6ms, application-code: 1286ms)
+ POST /api/text-to-isl 200 in 1289ms (next.js: 5ms, application-code: 1284ms)
+✓ Compiled in 24ms
+ GET /dashboard/text-to-isl 200 in 222ms (next.js: 145ms, application-code: 77ms)
+✓ Compiled in 16ms
+ POST /api/text-to-isl 200 in 1440ms (next.js: 37ms, application-code: 1403ms)
+ POST /api/text-to-isl 200 in 1887ms (next.js: 6ms, application-code: 1881ms)
+ GET /dashboard/text-to-isl 200 in 149ms (next.js: 92ms, application-code: 57ms)
+ POST /api/text-to-isl 200 in 2.5s (next.js: 62ms, application-code: 2.4s)
+ GET /dashboard/text-to-isl 200 in 144ms (next.js: 86ms, application-code: 58ms)
+ POST /api/text-to-isl 200 in 2.2s (next.js: 55ms, application-code: 2.1s)
+ GET /dashboard/text-to-isl 200 in 244ms (next.js: 14ms, application-code: 231ms)
+ POST /api/text-to-isl 200 in 1194ms (next.js: 6ms, application-code: 1189ms)
+ GET /dashboard/isl-to-text 200 in 1064ms (next.js: 1006ms, application-code: 58ms)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior (file://C:/Users/G R  HARSHA/OneDrive/Desktop/ISLerator/.next/dev/static/chunks/node_modules_next_dist_115brz8._.js:2431:13)
+ GET /dashboard/benchmarks 200 in 1065ms (next.js: 998ms, application-code: 67ms)
+ GET /api/benchmark 200 in 260ms (next.js: 245ms, application-code: 15ms)
+ GET /api/benchmark 200 in 17ms (next.js: 6ms, application-code: 12ms)
+ GET /dashboard/history 200 in 711ms (next.js: 656ms, application-code: 54ms)
+ GET /dashboard 200 in 74ms (next.js: 37ms, application-code: 37ms)
+ GET /dashboard/text-to-isl 200 in 55ms (next.js: 10ms, application-code: 45ms)
+ GET /api/health 200 in 1876ms (next.js: 46ms, application-code: 1831ms)
+ GET /api/health 200 in 747ms (next.js: 6ms, application-code: 741ms)
+^C^C

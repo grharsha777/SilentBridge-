@@ -1,0 +1,109 @@
+.playerWrap {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  background: #000;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.screen {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  border-bottom: 1px solid var(--border);
+}
+
+.frameDisplay {
+  animation: letterPop 0.2s ease-out;
+}
+
+.spellBox, .signBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.spellLabel, .signLabel {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+}
+
+.spellChar {
+  font-size: 6rem;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--badge-fingerspell);
+  background: var(--badge-fingerspell-bg);
+  width: 10rem;
+  height: 10rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--badge-fingerspell);
+  box-shadow: 0 0 20px rgba(123, 45, 139, 0.2);
+}
+
+.signGloss {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--conf-high);
+  background: var(--conf-high-bg);
+  padding: 1rem 2rem;
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--conf-high);
+  text-align: center;
+  box-shadow: 0 0 20px rgba(19, 115, 51, 0.1);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: var(--bg-surface);
+}
+
+.playBtn {
+  background: var(--bg-input);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  cursor: pointer;
+}
+.playBtn:hover:not(:disabled) {
+  background: var(--bg-hover);
+}
+.playBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.progressWrap {
+  flex: 1;
+  display: flex;
+  gap: 2px;
+  height: 6px;
+  background: var(--bg-input);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  margin-left: 0.5rem;
+}
+
+.trackNode {
+  background: var(--border);
+  height: 100%;
+  transition: background 0.2s;
+}
+
+.activeNode { background: var(--accent); }
+.pastNode { background: var(--text-muted); }

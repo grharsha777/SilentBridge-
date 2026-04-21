@@ -1,0 +1,176 @@
+.dash { padding: 1.5rem; max-width: 900px; }
+.loading { color: var(--text-muted); padding: 2rem; text-align: center; }
+
+.header { margin-bottom: 1.5rem; }
+.headerTop { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+.title { font-size: var(--text-2xl); font-weight: 700; margin-bottom: 0.25rem; }
+.sub { color: var(--text-secondary); font-size: var(--text-sm); }
+.savedBadge {
+  background: var(--status-success-bg);
+  color: var(--status-success-text);
+  padding: 0.35rem 0.75rem;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+  animation: fadeIn 0.2s ease;
+}
+
+.grid { display: flex; flex-direction: column; gap: 1.25rem; }
+
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+}
+.cardTitle { font-size: var(--text-md); font-weight: 600; margin-bottom: 0.25rem; }
+.cardDesc { font-size: var(--text-xs); color: var(--text-muted); margin-bottom: 1rem; }
+
+.optionGroup { display: flex; flex-direction: column; gap: 0.875rem; }
+
+/* Radio options */
+.radioLabel {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.625rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  position: relative;
+}
+.radioLabel:hover { border-color: var(--border); background: var(--bg-hover); }
+.radioLabel:has(input:checked) { border-color: var(--accent); background: var(--bg-hover); }
+.radioLabel input[type="radio"] {
+  margin-top: 2px;
+  accent-color: var(--accent);
+  flex-shrink: 0;
+}
+.optionName { display: block; font-size: var(--text-sm); font-weight: 500; }
+.optionHint { display: block; font-size: var(--text-xs); color: var(--text-muted); margin-top: 0.15rem; }
+.recommended {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.75rem;
+  font-size: 0.6rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--status-success-text);
+  background: var(--status-success-bg);
+  padding: 0.1rem 0.4rem;
+  border-radius: var(--radius-full);
+}
+
+.disabledOption {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.625rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.disabledOption input { margin-top: 2px; }
+.honestBadge {
+  display: inline-block;
+  font-size: 0.6rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--status-warning-text);
+  background: var(--status-warning-bg);
+  padding: 0.1rem 0.4rem;
+  border-radius: var(--radius-full);
+  margin-top: 0.25rem;
+}
+
+/* Select */
+.selectGroup { display: flex; flex-direction: column; gap: 0.25rem; }
+.selectLabel { font-size: var(--text-sm); font-weight: 500; }
+.select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+}
+.selectHint { font-size: var(--text-xs); color: var(--text-muted); }
+
+/* Slider */
+.sliderGroup { display: flex; flex-direction: column; gap: 0.25rem; }
+.sliderHeader { display: flex; justify-content: space-between; align-items: center; }
+.sliderValue {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  font-family: var(--font-mono);
+  color: var(--accent);
+  background: var(--bg-input);
+  padding: 0.1rem 0.4rem;
+  border-radius: var(--radius-xs);
+}
+.slider {
+  width: 100%;
+  height: 6px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+/* Toggle */
+.toggleLabel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  font-size: var(--text-sm);
+  cursor: pointer;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.toggleLabel:last-child { border-bottom: none; }
+.toggleLabel input { display: none; }
+.toggleTrack {
+  position: relative;
+  width: 36px;
+  height: 20px;
+  background: var(--border);
+  border-radius: 10px;
+  transition: background 0.2s;
+  flex-shrink: 0;
+}
+.toggleLabel input:checked + .toggleTrack { background: var(--accent); }
+.toggleThumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  background: white;
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+.toggleLabel input:checked + .toggleTrack .toggleThumb { transform: translateX(16px); }
+
+/* Danger Zone */
+.dangerZone {
+  margin-top: 2rem;
+  padding: 1rem;
+  border: 1px solid var(--status-error-bg);
+  border-radius: var(--radius-lg);
+  background: var(--status-error-bg);
+}
+.dangerTitle { font-size: var(--text-sm); font-weight: 600; color: var(--danger); margin-bottom: 0.75rem; }
+.dangerBtn {
+  padding: 0.5rem 1rem;
+  background: var(--danger);
+  color: white;
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  transition: opacity 0.15s;
+}
+.dangerBtn:hover { opacity: 0.85; }

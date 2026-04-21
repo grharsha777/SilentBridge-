@@ -1,0 +1,37 @@
+.wrap { display: flex; flex-direction: column; gap: 0.35rem; }
+
+.header { display: flex; align-items: center; justify-content: space-between; }
+
+.labelText {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.track {
+  height: 4px;
+  background: var(--border);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 0.4s ease;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.1rem 0.45rem;
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.high   { background: var(--conf-high-bg);   color: var(--conf-high);   }
+.medium { background: var(--conf-medium-bg); color: var(--conf-medium); }
+.low    { background: var(--conf-low-bg);    color: var(--conf-low);    }
+.insuf  { background: var(--conf-low-bg);    color: var(--conf-low);    }

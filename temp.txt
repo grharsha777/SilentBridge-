@@ -1,0 +1,83 @@
+
+      { id: '1', label: 'Hand Detection (Real-time)', stage: 'idle' },
+      { id: '2', label: 'Session Recording', stage: 'idle' },
+      { id: '3', label: 'Temporal Analysis', stage: 'idle' },
+      { id: '4', label: 'Vision Model Processing', stage: 'idle' },
+    ]);
+  
+    // Update trace UI based on stream/detection state
+    useEffect(() => {
+      if (stream && mpReady) {
+        setSteps(s => s.map(step =>
+          step.id === '1' ? {
+            ...step,
+            stage: 'running',
+            detail: landmarks
+              ? landmarks.handsVisible
+                ? `Hands detected (score: ${landmarks.score.toFixed(2)})`
+                : 'Monitoring — no hands visible'
+              : 'Initializing...'
+          }
+          : step.id === '2' ? {
+            ...step,
+            stage: 'running',
+            detail: quality
+              ? quality.sendable
+                ? `Ready (score: ${quality.score.toFixed(2)})`
+                : `Issues: ${quality.issues.join(', ') || 'waiting'}`
+              : 'Waiting...'
+          }
+          : step
+        ));
+      } else if (!stream) {
+        // Camera off — reset all detection status
+        setSteps(s => s.map(step =>
+          step.id === '1' || step.id === '2'
+            ? { ...step, stage: 'idle', detail: undefined }
+            : step
+        ));
+      }
+    }, [stream, mpReady, landmarks, quality]);
+  
+>   const analyzeFrame = async () => {
+      if (!stream || isProcessing || !quality?.sendable) return;
+  
+      setIsProcessing(true);
+      setResult(null);
+      setSteps(s => s.map(step =>
+        step.id === '3'
+          ? { ...step, stage: 'running', detail: 'Sending frame to Gemini...', ms: undefined }
+          : step
+      ));
+  
+      const startTotal = Date.now();
+      try {
+        const frame = captureFrame();
+        if (!frame) throw new Error('Failed to capture frame');
+  
+        const startMs = Date.now();
+        const res = await fetch('/api/isl-to-text', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ frame, lang: 'en' })
+        });
+        const data = await res.json();
+        const endMs = Date.now() - startMs;
+  
+        if (!res.ok) throw new Error(data.error || 'Inference failed');
+  
+        setSteps(s => s.map(step =>
+          step.id === '3' ? { ...step, stage: 'done', ms: endMs } : step
+        ));
+        setResult(data);
+  
+        // Save to history if not ephemeral
+        if (settings.privacyMode === 'local-storage') {
+          await addHistoryEntry({
+            id: generateHistoryId(),
+            type: 'isl-to-text',
+            timestamp: Date.now(),
+            input: '(camera frame)',
+            output: data.text || data.gloss || 'No sign detected',
+            confidence: data.confidence,
+
